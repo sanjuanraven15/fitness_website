@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRONWOOD — Strength Forged in the Wild</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Progress rail (signature element: weight-plate stack that loads as you scroll) -->
+<div class="rail" aria-hidden="true">
+  <div class="rail-track">
+    <div class="rail-fill" id="railFill"></div>
+  </div>
+  <span class="rail-label" id="railLabel">00</span>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">IRON<span>WOOD</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#programs" data-nav>Programs</a>
+      <a href="#about" data-nav>Philosophy</a>
+      <a href="#coaches" data-nav>Coaches</a>
+      <a href="#pricing" data-nav>Membership</a>
+      <a href="#testimonials" data-nav>Stories</a>
+    </nav>
+    <a href="#pricing" class="btn btn-primary nav-cta">Join the Pack</a>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#programs" data-nav>Programs</a>
+  <a href="#about" data-nav>Philosophy</a>
+  <a href="#coaches" data-nav>Coaches</a>
+  <a href="#pricing" data-nav>Membership</a>
+  <a href="#testimonials" data-nav>Stories</a>
+  <a href="#pricing" class="btn btn-primary">Join the Pack</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-media">
+    <img src="gym/1.jpg" alt="Athlete training with heavy iron under low light">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="hero-content">
+    <p class="eyebrow mono">EST. IN THE HIGH TIMBER — STRENGTH GYM</p>
+    <h1 class="hero-title">
+      TRAIN LIKE THE<br>
+      MOUNTAIN <span class="stroke">DOESN'T</span><br>
+      MOVE.
+    </h1>
+    <p class="hero-sub">Ironwood is a strength club built for people who'd rather earn their calm than buy it. No mirrors for selfies. No shortcuts. Just iron, breath, and the next rep.</p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn btn-primary">Start Your First Week Free</a>
+      <a href="#programs" class="btn btn-ghost">See the Programs ↓</a>
+    </div>
+  </div>
+  <div class="hero-scroll mono">SCROLL<span>—</span></div>
+</section>
+
+<!-- STATS -->
+<section class="stats" id="stats">
+  <div class="stat">
+    <span class="stat-num mono" data-count="412">0</span>
+    <span class="stat-label">Members Under the Bar</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num mono" data-count="9">0</span>
+    <span class="stat-label">Programs on the Floor</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num mono" data-count="27">0</span>
+    <span class="stat-label">Tons Lifted, Avg / Week</span>
+  </div>
+  <div class="stat">
+    <span class="stat-num mono" data-count="6">0</span>
+    <span class="stat-label">Years Forging Athletes</span>
+  </div>
+</section>
+
+<div class="jagged jagged-down" aria-hidden="true"></div>
+
+<!-- ABOUT / PHILOSOPHY -->
+<section class="about" id="about">
+  <div class="about-media reveal">
+    <img src="gym/6.avif" alt="Close focus on an athlete mid-lift">
+    <div class="about-tag mono">NO.7 BARBELL CLUB</div>
+  </div>
+  <div class="about-copy">
+    <p class="eyebrow mono">OUR PHILOSOPHY</p>
+    <h2 class="section-title">The gym is the woods. <br>The weight is the weather.</h2>
+    <p class="lead">We named this place after a tree that grows so dense it sinks in water. That's the standard. Not fast. Not flashy. Dense — the kind of strength that doesn't wash out when the season turns hard.</p>
+    <ul class="checklist">
+      <li><strong>Coached, not counted.</strong> Every block is written by a coach who watches you move, not an app that watches your steps.</li>
+      <li><strong>Built on the basics.</strong> Squat, hinge, press, pull, carry. We get elaborate only after those are honest.</li>
+      <li><strong>Seasons, not streaks.</strong> Training blocks in cycles that respect fatigue instead of punishing rest days.</li>
+    </ul>
+    <a href="#coaches" class="text-link">Meet the coaches who'll write your program →</a>
+  </div>
+</section>
+
+<div class="jagged jagged-up" aria-hidden="true"></div>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs">
+  <div class="section-head">
+    <p class="eyebrow mono">THE FLOOR</p>
+    <h2 class="section-title">Four ways in. <br>One standard.</h2>
+    <p class="lead">Pick your entry point. Every path shares the same coaching floor and the same iron.</p>
+  </div>
+  <div class="program-grid">
+    <article class="program-card reveal">
+      <div class="program-media"><img src="gym/2.jpg" alt="Strength training session"></div>
+      <div class="program-body">
+        <span class="mono program-num">A</span>
+        <h3>Iron Foundations</h3>
+        <p>Squat, bench, deadlift, press — built from the ground up with a coach in your ear every set.</p>
+        <span class="tag">Strength · 60 min</span>
+      </div>
+    </article>
+    <article class="program-card reveal">
+      <div class="program-media"><img src="gym/3.jpg" alt="Conditioning class in session"></div>
+      <div class="program-body">
+        <span class="mono program-num">B</span>
+        <h3>Timberline Conditioning</h3>
+        <p>Engine work for people who lift. Sleds, rowers, and intervals that build a bigger tank, not burnout.</p>
+        <span class="tag">Conditioning · 45 min</span>
+      </div>
+    </article>
+    <article class="program-card reveal">
+      <div class="program-media"><img src="gym/4.jpg" alt="Mobility and recovery session"></div>
+      <div class="program-body">
+        <span class="mono program-num">C</span>
+        <h3>Deadwood Mobility</h3>
+        <p>The unglamorous work that keeps you training into your 60s. Joints, breath, and tissue that actually recovers.</p>
+        <span class="tag">Mobility · 40 min</span>
+      </div>
+    </article>
+    <article class="program-card reveal">
+      <div class="program-media"><img src="gym/5.jpeg" alt="Small group performance training"></div>
+      <div class="program-body">
+        <span class="mono program-num">D</span>
+        <h3>Ridgeline Performance</h3>
+        <p>Small-group programming for competitive lifters and hybrid athletes chasing a number on the platform.</p>
+        <span class="tag">Performance · 75 min</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- WHY / FEATURES -->
+<section class="features">
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><path d="M6 24h6M36 24h6M14 16v16M34 16v16M14 24h20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+    </span>
+    <h3>Real Iron, No Waitlist</h3>
+    <p>Plates up to 45s, four power racks, and a floor big enough that you're never sharing a bar you don't want to.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2.5" fill="none"/><path d="M24 14v10l7 4" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+    </span>
+    <h3>Programming That Adapts</h3>
+    <p>Coaches adjust the block week to week based on how you're actually recovering, not a template written in January.</p>
+  </div>
+  <div class="feature">
+    <span class="feature-icon" aria-hidden="true">
+      <svg viewBox="0 0 48 48"><path d="M24 6l4.5 9.5L39 17l-7.5 7L33.5 35 24 29.5 14.5 35 16.5 24 9 17l10.5-1.5z" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linejoin="round"/></svg>
+    </span>
+    <h3>A Floor That Knows Your Name</h3>
+    <p>Capped classes, honest feedback, and coaches who'll stop your set before your form does it for them.</p>
+  </div>
+</section>
+
+<div class="jagged jagged-down" aria-hidden="true"></div>
+
+<!-- COACHES -->
+<section class="coaches" id="coaches">
+  <div class="section-head light">
+    <p class="eyebrow mono">THE COACHING STAFF</p>
+    <h2 class="section-title">The people who'll write your program.</h2>
+  </div>
+  <div class="coach-grid">
+    <article class="coach-card reveal">
+      <div class="coach-avatar mono">MR</div>
+      <h3>Mara Reyes</h3>
+      <span class="coach-role">Head Coach · Strength</span>
+      <p>Twelve years coaching raw powerlifting. Believes 90% of injuries come from ego, not iron.</p>
+    </article>
+    <article class="coach-card reveal">
+      <div class="coach-avatar mono">DT</div>
+      <h3>Dez Thornton</h3>
+      <span class="coach-role">Conditioning Lead</span>
+      <p>Former college rower turned engine specialist. Will make you hate the assault bike, then thank him for it.</p>
+    </article>
+    <article class="coach-card reveal">
+      <div class="coach-avatar mono">SI</div>
+      <h3>Sena Ibarra</h3>
+      <span class="coach-role">Mobility & Recovery</span>
+      <p>Physio background. The reason half the floor can still touch their toes at 50.</p>
+    </article>
+    <article class="coach-card reveal">
+      <div class="coach-avatar mono">JK</div>
+      <h3>Jonas Kade</h3>
+      <span class="coach-role">Performance Director</span>
+      <p>Coaches the competitive team. If you've got a total you're chasing, he's got the block for it.</p>
+    </article>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <img src="gym/7.jpg" alt="Wide shot of the training floor">
+  <div class="cta-scrim"></div>
+  <div class="cta-content">
+    <h2>Your first week costs nothing. <br>Everything after that is on you.</h2>
+    <a href="#pricing" class="btn btn-primary">Claim Your Free Week</a>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing" id="pricing">
+  <div class="section-head">
+    <p class="eyebrow mono">MEMBERSHIP</p>
+    <h2 class="section-title">Pick your commitment.</h2>
+    <p class="lead">No sign-up fees. No 12-month contracts. Cancel with two weeks' notice, no hard feelings.</p>
+  </div>
+  <div class="pricing-grid">
+    <article class="price-card reveal">
+      <h3>Drop-In</h3>
+      <p class="price"><span class="mono">$22</span><span class="per">/ class</span></p>
+      <p class="price-desc">For travelers and the commitment-shy. Come lift, no strings.</p>
+      <ul>
+        <li>Access to any single class</li>
+        <li>Open floor time after class</li>
+        <li>No booking fee</li>
+      </ul>
+      <a href="#" class="btn btn-outline">Book a Class</a>
+    </article>
+    <article class="price-card featured reveal">
+      <span class="badge mono">MOST JOIN THIS</span>
+      <h3>Full Floor</h3>
+      <p class="price"><span class="mono">$139</span><span class="per">/ month</span></p>
+      <p class="price-desc">Unlimited classes, open gym, and a coach who knows your numbers.</p>
+      <ul>
+        <li>Unlimited classes, every program</li>
+        <li>Open gym access, 5am–11pm</li>
+        <li>Monthly check-in with your coach</li>
+        <li>Guest pass, once a month</li>
+      </ul>
+      <a href="#" class="btn btn-primary">Join the Floor</a>
+    </article>
+    <article class="price-card reveal">
+      <h3>Performance</h3>
+      <p class="price"><span class="mono">$219</span><span class="per">/ month</span></p>
+      <p class="price-desc">For the competitive team and anyone chasing a real number.</p>
+      <ul>
+        <li>Everything in Full Floor</li>
+        <li>Individualized programming</li>
+        <li>Competition day coaching</li>
+        <li>Priority rack booking</li>
+      </ul>
+      <a href="#" class="btn btn-outline">Apply for a Spot</a>
+    </article>
+  </div>
+</section>
+
+<div class="jagged jagged-up" aria-hidden="true"></div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="section-head light">
+    <p class="eyebrow mono">FROM THE FLOOR</p>
+    <h2 class="section-title">Six years of people showing up anyway.</h2>
+  </div>
+  <div class="slider" id="slider">
+    <div class="slides" id="slides">
+      <blockquote class="slide">
+        <p>“I walked in able to squat the bar. Fourteen months later I pulled 315 off the floor. Nobody here made a big deal of it — they just expected it eventually.”</p>
+        <cite>— Priya N., Full Floor member since 2023</cite>
+      </blockquote>
+      <blockquote class="slide">
+        <p>“Dez's conditioning class is the only cardio I've stuck with longer than three weeks in my life. I still don't love the rower. I love what it did to my mile time.”</p>
+        <cite>— Marcus O., Full Floor member since 2022</cite>
+      </blockquote>
+      <blockquote class="slide">
+        <p>“Sena fixed a shoulder two physios told me to just live with. I'm 54 and back to overhead pressing. That's worth more than the membership fee by itself.”</p>
+        <cite>— Denise K., Performance member since 2021</cite>
+      </blockquote>
+      <blockquote class="slide">
+        <p>“No mirrors, no music videos, no influencers filming their sets. Just a coach counting my reps out loud so I can't cut one short. It's what I needed.”</p>
+        <cite>— Tomas R., Full Floor member since 2024</cite>
+      </blockquote>
+    </div>
+    <div class="slider-controls">
+      <button id="prevSlide" aria-label="Previous story">←</button>
+      <div class="slider-dots" id="sliderDots"></div>
+      <button id="nextSlide" aria-label="Next story">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a href="#top" class="brand">IRON<span>WOOD</span></a>
+      <p>A strength club in the high timber. Est. six years running on iron, coffee, and stubbornness.</p>
+      <form class="newsletter" id="newsletterForm">
+        <label for="newsletterEmail" class="mono">GET THE WEEKLY PROGRAMMING NOTE</label>
+        <div class="newsletter-row">
+          <input type="email" id="newsletterEmail" placeholder="you@email.com" required>
+          <button type="submit" class="btn btn-primary">Sign Up</button>
+        </div>
+        <p class="newsletter-msg" id="newsletterMsg" role="status"></p>
+      </form>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h4 class="mono">FLOOR</h4>
+        <a href="#programs">Programs</a>
+        <a href="#about">Philosophy</a>
+        <a href="#coaches">Coaches</a>
+      </div>
+      <div>
+        <h4 class="mono">JOIN</h4>
+        <a href="#pricing">Membership</a>
+        <a href="#testimonials">Stories</a>
+        <a href="#top">Free First Week</a>
+      </div>
+      <div>
+        <h4 class="mono">VISIT</h4>
+        <p>412 Timberline Rd<br>Ashford, WA</p>
+        <p>Mon–Fri 5am–11pm<br>Sat–Sun 7am–7pm</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Ironwood Barbell Club. All reps counted.</p>
+    <button id="toTop" class="to-top mono" aria-label="Back to top">↑ TOP</button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
